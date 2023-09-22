@@ -2,4 +2,4 @@ Voor de squad page hadden we eerst een discord design er voor gekozen, en dit is
 
 Ik heb daarvoor Adobe XD gebruikt
 
-[Squad Page](https://github.com/fdnd-task/your-tribe-for-life-squad-page)
+<img width="1332" alt="image" src="https://github.com/amirnapoletano/SPRINT-13-your-tribe-for-life-squad-page/assets/81859699/e4be99d7-802d-49b7-a055-624c22b8af27">
